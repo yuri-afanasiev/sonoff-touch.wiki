@@ -5,7 +5,7 @@
 - fs_bin 
 - code_bin
 
-Например ```/esp_update?fs_bin=http://esptest.esy.es/project6/build/fs.bin&code_bin=http://esptest.esy.es/project6/build/code.bin```
+Например ```http://192.168.1.233/esp_update?fs_bin=http://esptest.esy.es/project6/build/fs.bin&code_bin=http://esptest.esy.es/project6/build/code.bin```
 
 #### Ответ
 ```{"status":"1"}```
