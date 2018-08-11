@@ -15,3 +15,4 @@
 ### [Управление реле](https://github.com/yuri-afanasiev/sonoff-touch/wiki/MQTT-Управление-реле)
 ### [Управление светодиодом](https://github.com/yuri-afanasiev/sonoff-touch/wiki/MQTT-Управление-светодиодом)
 ### [Управление сенсорной кнопкой](https://github.com/yuri-afanasiev/sonoff-touch/wiki/MQTT--Управление-сенсорной-кнопкой)
+### [Status](https://github.com/yuri-afanasiev/sonoff-touch/wiki/MQTT-Status)
