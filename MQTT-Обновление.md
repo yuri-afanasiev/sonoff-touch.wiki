@@ -6,9 +6,9 @@
 - fs 
 
 ## Например
-`Topic /home/room1/switch/sonoff-touch/update` 
+`Topic /home/room2/boiler/sonoff-pow2/update` 
 `Message  {"code":"","fs":""}`
 
 #### Ответ
-`Topic /home/room1/switch/sonoff-touch/update/status `
+`Topic /home/room2/boiler/sonoff-pow2/update/status `
 `Message  {"status":"1"}`
