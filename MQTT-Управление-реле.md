@@ -5,12 +5,19 @@
 - status 0 - OFF 1 - ON
 
 ## Например
+
 ### (Уровень устройства)
 #### Включение
 `Topic /home/room1/switch/sonoff-touch/relay`
 
 `Message  {"status":"1"}`
 #### Ответ 
+#### activated - откуда было выполнено действие:
+- 0-Кнопка
+- 1-Web
+- 2-Mqtt
+
+
 ` Topic /home/room1/switch/sonoff-touch/relay/status `
 
 `Message  {"status":"1","activated":"2"}`
